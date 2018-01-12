@@ -12,6 +12,7 @@ Dependencies
  - gtk3-devel >= 3.20
  - gtksourceview3-devel
  - webkitgtk4-devel
+ - gtkspell
  - pandoc
 
 #### Build Instructions
