@@ -6,6 +6,6 @@ If you wish to customize the available `CSS` or create new ones, this is the bas
 
 [[https://github.com/fabiocolacio/Marker/blob/master/docs/img/structure.png|alt=octocat]]
 
-**Note** that all the basic tag are, clearly, valid, such as `<h2>`-`<h6>` or `<table>` etc etc.
+**Note** that all the basic tag are, clearly, valid, such as `<h2>`-`<h6>` or `<table>` etc etc. While `<h1>` is only used by the title.
 
 ## Beamer Class
